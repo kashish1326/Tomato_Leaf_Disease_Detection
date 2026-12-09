@@ -1,0 +1,11 @@
+# Datasets and archives
+dataset/
+*.zip
+
+# Large model files (remove these lines if you want to upload models)
+*.h5
+*.keras
+
+# Python environments and cache
+venv/
+__pycache__/
